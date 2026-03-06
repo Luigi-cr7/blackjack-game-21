@@ -15,8 +15,8 @@ A command-line Blackjack game built in Python.
 
 ## What I Learned 
 - How to structure a program using functions
-- How to dealer algorithm works in Blackjack
-- Using if __name__ == "__main__= correctly
+- How the dealer algorithm works in Blackjack
+- Using `if __name__ == "__main__"` correctly
 
 ## Project Info
 Originally created: March 30, 2025
